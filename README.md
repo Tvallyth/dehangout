@@ -1,141 +1,235 @@
-<p align="center">
-  <img src="public/readme-banner.svg" alt="De Windmolen — Negeri Kincir Angin" width="100%" />
-</p>
+<div align="center">
 
-<h1 align="center">🇳🇱 De Windmolen</h1>
+<img src="public/readme-banner.svg" alt="De Windmolen — Negeri Kincir Angin" width="100%" />
 
-<p align="center">
-  <strong>Showcase poster interaktif tentang Belanda — negeri kincir angin, kanal, tulip, dan polder.</strong><br/>
-  Tanpa unsur jual beli. Murni poster hidup yang bisa di-scroll seperti film.
-</p>
+# De Windmolen
 
-<p align="center">
-  <a href="https://by.stylish.my.id"><img alt="Live Preview" src="https://img.shields.io/badge/🌐_LIVE_PREVIEW-by.stylish.my.id-f36c21?style=for-the-badge" /></a>
-  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-21468b?style=for-the-badge" /></a>
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js" />
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-3D-2e7d4f?style=for-the-badge&logo=three.js" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
+**Showcase poster interaktif tentang Belanda — negeri kincir angin, kanal, tulip, dan polder.**
 
-<p align="center">
-  🟠 Oranye Koningsdag &nbsp;·&nbsp; 🔵 Kobalt Delft &nbsp;·&nbsp; 🔴⚪🔵 Merah–Putih–Biru &nbsp;·&nbsp; 🟢 Hijau Polder &nbsp;·&nbsp; 🟡 Kuning Tulip
-</p>
+Poster Delft, film 3D Kinderdijk, dan dua puluh bab animasi scroll
+dalam satu alur film. Tanpa unsur jual beli.
+
+[![Live Preview](https://img.shields.io/badge/Live_Preview-by.stylish.my.id-f36c21?style=flat-square)](https://by.stylish.my.id)
+[![License: MIT](https://img.shields.io/badge/License-MIT-21468b?style=flat-square)](LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=next.js)](https://nextjs.org)
+[![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=black)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Three.js](https://img.shields.io/badge/Three.js-3D-000000?style=flat-square&logo=three.js)](https://threejs.org)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+
+**[Buka live preview →](https://by.stylish.my.id)**
+
+</div>
 
 ---
 
-## 👀 Preview Web
+## Daftar Isi
 
-### 👉 **[https://by.stylish.my.id](https://by.stylish.my.id)** 👈
+- [Preview](#preview)
+- [Fitur](#fitur)
+- [Bab Perjalanan](#bab-perjalanan)
+- [Tech Stack](#tech-stack)
+- [Arsitektur](#arsitektur)
+- [Quick Start](#quick-start)
+- [Scripts](#scripts)
+- [Deployment](#deployment)
+- [Performa & Aksesibilitas](#performa--aksesibilitas)
+- [Palet Warna](#palet-warna)
+- [Kredit Foto](#kredit-foto)
+- [Lisensi](#lisensi)
 
-Buka di HP untuk rasa terbaiknya — situs ini **mobile-first**. Scroll pelan-pelan dari atas sampai ombak penutup, dan geser kincir 3D-nya pakai jari.
+---
 
-| Bab | Isi |
-| --- | --- |
-| 🌀 Loader | Bilah kincir berputar cepat, melambat, tidak pernah berhenti — membuka seperti iris |
-| 🍽️ Poster Delft | Tipografi raksasa berlapis + piring Delft berisi adegan senja hidup |
-| 🎬 Film 3D Kinderdijk | Kincir 3D realistis, scroll jadi kamera orbit, geser horizontal untuk memutar |
-| 🚤 Kanal Amsterdam | Foto nyata, shimmer cahaya, riak air |
-| 🌷 Keukenhof | Ladang tulip full-bleed warna asli |
-| 🏡 Giethoorn | Desa tanpa jalan raya, 176 jembatan kayu |
-| 💨 Angka Angin | 38 km/jam, garis radial, judul scrub redup → terang |
-| 🩻 Rontgen Kincir | Morph siluet tembus pandang → berwarna |
-| 🎞️ Wipe | Kanal Amsterdam berganti ladang tulip dalam satu bingkai |
-| 🃏 Kipas Kartu Pos | Tumpukan kartu membuka seperti kipas 3D |
-| 🏳️ Banner Kinderdijk | Objek raksasa melintasi tipografi berlawanan arah |
-| 📊 Panel Statistik | Clip-expand horizontal dari tengah |
-| 📜 Manifesto Polder | Kata demi kata menyala mengikuti scroll |
-| 🔤 NEDERLAND | Tipografi outline raksasa tertutup foto |
-| 🌅 Cascade | Siang jadi malam, strip foto diagonal |
-| 🌊 Polder Air Naik | Laut naik melewati tanah −6,7 m |
-| 🚲 Fietsroute | Rute sepeda 6 kota tergambar mengikuti scroll |
-| 🔧 Exploded View | Kincir dibongkar: atap, sail, roda gigi, badan |
-| 🍂 Empat Musim | Semi tulip → panas → gugur → salju, berganti di tempat |
-| 🖼️ Galeri Polder | Editorial asimetris, zoom scrub |
-| 🌊 Ombak Penutup | Logo bulat tumbuh di atas ombak berlapis |
+## Preview
 
-## ✨ Fitur & Animasi
+<div align="center">
 
-- **Banyak animasi, tetap smooth** — scrub pendek, pin hemat (sticky CSS), animasi hanya `transform` / `opacity` / `clip-path`
-- **Smooth scroll** Lenis + GSAP ScrollTrigger, sentuh native di mobile
-- **3D realistis** Three.js: badan batu bertekstur, atap jerami, sail lattice berputar, matahari senja, bayangan lembut, kanal beriak, rumah kanal, perahu bergoyang, ladang tulip instanced
-- **Kualitas adaptif** — DPR dan detail 3D turun otomatis saat frame melambat; render berhenti saat di luar layar
-- **Aktor piring Delft** — besar di hero, parkir di luar layar selama bab tengah (tidak pernah menimpa teks), tumbuh lagi di penutup
-- **Bar progres atas + label bab bawah** — tidak menghalangi konten
-- **Palet Belanda sendiri** — oranye Koningsdag `#f36c21`, kobalt Delft `#21468b`, merah bendera `#ae1c28`, hijau polder `#2e7d4f`, kuning tulip `#f2c230`, krem
-- **Foto nyata warna asli** untuk kanal, tulip, Kinderdijk, dan Giethoorn
+<a href="https://by.stylish.my.id">
+  <img src="public/og.jpg" alt="Preview De Windmolen — poster Delft dan kincir angin Kinderdijk" width="100%" />
+</a>
 
-## 🧱 Stack
+**[https://by.stylish.my.id](https://by.stylish.my.id)**
 
-| Teknologi | Peran |
-| --- | --- |
-| **Next.js 16 + React 19 + TypeScript** | App Router, fondasi produksi |
-| **Tailwind CSS 4** | Styling mobile-first |
-| **Three.js** | Film 3D Kinderdijk prosedural, lazy load |
-| **GSAP ScrollTrigger** | Scrub, parallax, reveal |
-| **Lenis** | Smooth scroll |
-| **Vercel** | Deploy produksi |
+</div>
 
-## 🚀 Menjalankan Lokal
+Situs ini **mobile-first** — buka di HP untuk rasa terbaiknya. Scroll
+pelan-pelan dari poster pembuka sampai ombak penutup, dan geser kincir
+3D-nya dengan jari.
 
-```bash
-npm install
-npm run dev        # http://localhost:3000
-```
+## Fitur
 
-Verifikasi:
+- **Dua puluh bab animasi scroll** — morph rontgen, wipe satu bingkai,
+  kipas kartu pos 3D, manifesto kata demi kata, rute sepeda tergambar,
+  exploded view kincir, empat musim berganti di tempat, dan lainnya.
+- **Film 3D Kinderdijk** — kincir prosedural Three.js: badan batu
+  bertekstur, atap jerami, sail lattice berputar, matahari senja,
+  bayangan lembut, kanal beriak, rumah kanal, perahu bergoyang, dan
+  ladang tulip *instanced*. Scroll menjadi kamera orbit; geser
+  horizontal untuk memutar.
+- **Aktor piring Delft** — besar di hero, parkir di luar layar selama
+  bab tengah sehingga tidak pernah menimpa teks, lalu tumbuh lagi di
+  atas ombak penutup.
+- **Smooth scroll** — Lenis dan GSAP ScrollTrigger dalam satu ticker
+  terpadu, sentuh native di mobile, scrub pendek agar animasi tidak
+  tertinggal di belakang jari.
+- **Kualitas adaptif** — resolusi dan detail 3D turun otomatis saat
+  frame melambat; render berhenti saat bab 3D di luar layar.
+- **Navigasi yang tidak menghalangi** — garis progres tipis di atas dan
+  label bab kecil di bawah, keduanya di luar jalur konten.
+- **Foto nyata warna asli** — kanal Amsterdam, ladang tulip Keukenhof,
+  Giethoorn, dan Kinderdijk, tanpa duotone.
 
-```bash
-npm run lint
-npm run typecheck
-npm run build
-npm run start      # jalankan hasil build
-```
+## Bab Perjalanan
 
-Butuh Node.js ≥ 20.9. Tanpa environment variable tambahan.
+| # | Bab | Isi |
+| ---: | --- | --- |
+| 01 | Loader | Bilah kincir berputar cepat, melambat, tidak pernah berhenti — membuka seperti iris |
+| 02 | Poster Delft | Tipografi raksasa berlapis dan piring Delft berisi adegan senja hidup |
+| 03 | Film 3D Kinderdijk | Kincir 3D realistis; scroll jadi kamera orbit, geser untuk memutar |
+| 04 | Kanal Amsterdam | Foto nyata dengan shimmer cahaya dan riak air |
+| 05 | Keukenhof | Ladang tulip *full-bleed* warna asli |
+| 06 | Giethoorn | Desa tanpa jalan raya dengan 176 jembatan kayu |
+| 07 | Angka Angin | 38 km/jam, garis radial, judul scrub redup menjadi terang |
+| 08 | Rontgen Kincir | Morph siluet tembus pandang menjadi berwarna |
+| 09 | Wipe | Kanal Amsterdam berganti ladang tulip dalam satu bingkai |
+| 10 | Kipas Kartu Pos | Tumpukan kartu membuka seperti kipas 3D |
+| 11 | Banner Kinderdijk | Objek raksasa melintasi tipografi berlawanan arah |
+| 12 | Panel Statistik | *Clip-expand* horizontal dari tengah |
+| 13 | Manifesto Polder | Kata demi kata menyala mengikuti scroll |
+| 14 | NEDERLAND | Tipografi *outline* raksasa tertutup foto |
+| 15 | Cascade | Siang jadi malam dalam strip foto diagonal |
+| 16 | Polder Air Naik | Permukaan laut naik melewati tanah −6,7 m |
+| 17 | Fietsroute | Rute sepeda enam kota tergambar mengikuti scroll |
+| 18 | Exploded View | Kincir dibongkar: atap, sail, roda gigi, badan |
+| 19 | Empat Musim | Semi tulip, panas, gugur, salju — berganti di tempat |
+| 20 | Galeri Polder | Editorial asimetris dengan zoom scrub |
+| 21 | Ombak Penutup | Logo bulat tumbuh di atas ombak berlapis |
 
-## 🗂️ Struktur
+## Tech Stack
+
+| Teknologi | Versi | Peran |
+| --- | --- | --- |
+| [Next.js](https://nextjs.org) | 16 | App Router, fondasi produksi |
+| [React](https://react.dev) | 19 | Komponen UI |
+| [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
+| [Tailwind CSS](https://tailwindcss.com) | 4 | Styling mobile-first |
+| [Three.js](https://threejs.org) | 0.188 | Film 3D Kinderdijk prosedural, *lazy load* |
+| [GSAP ScrollTrigger](https://gsap.com/scrolltrigger) | 3 | Scrub, parallax, reveal |
+| [Lenis](https://lenis.darkroom.engineering) | 1 | Smooth scroll |
+| [Vercel](https://vercel.com) | — | Deployment produksi |
+
+## Arsitektur
 
 ```text
 dehangout/
 ├── app/
-│   ├── globals.css        # token warna Belanda + gaya global
-│   ├── icon.svg           # favicon kincir
-│   ├── layout.tsx
-│   └── page.tsx           # poster hero + poster foto + penutup
+│   ├── globals.css          # Token warna Belanda dan gaya global
+│   ├── icon.svg             # Favicon kincir angin
+│   ├── layout.tsx           # Metadata, Open Graph, font
+│   └── page.tsx             # Poster hero, poster foto, penutup
 ├── components/
-│   ├── Chapters.tsx       # bab-bab animasi (rontgen, wipe, kipas, …)
-│   ├── DelftPlate.tsx     # aktor piring Delft
-│   ├── Loader.tsx         # loader kincir iris
-│   ├── Progress.tsx       # bar atas + label bab bawah
-│   ├── SmoothScroll.tsx   # Lenis + GSAP ticker terpadu
-│   ├── WaveFinale.tsx     # ombak penutup
-│   ├── Windmill3D.tsx     # film 3D Kinderdijk (Three.js)
-│   └── adaptiveQuality.ts # kualitas 3D adaptif
-└── public/
-    ├── photos/            # foto nyata (kredit di bawah)
-    └── readme-banner.svg  # banner README ini
+│   ├── Chapters.tsx         # Bab animasi: rontgen, wipe, kipas, …
+│   ├── DelftPlate.tsx       # Aktor piring Delft
+│   ├── Loader.tsx           # Loader kincir membuka seperti iris
+│   ├── Progress.tsx         # Bar progres atas dan label bab bawah
+│   ├── SmoothScroll.tsx     # Lenis + GSAP dalam satu ticker
+│   ├── WaveFinale.tsx       # Ombak penutup berlapis
+│   ├── Windmill3D.tsx       # Film 3D Kinderdijk (Three.js)
+│   └── adaptiveQuality.ts   # Kualitas 3D adaptif per frame
+├── public/
+│   ├── og.jpg               # Gambar Open Graph / preview
+│   ├── photos/              # Foto nyata (kredit di bawah)
+│   └── readme-banner.svg    # Banner README
+├── LICENSE
+└── README.md
 ```
 
-## ☁️ Deploy
+Prinsip geraknya sederhana: animasi hanya memakai `transform`,
+`opacity`, dan `clip-path`; pin memakai *sticky* CSS seperlunya;
+bab 3D dimuat malas dan berhenti render saat tidak terlihat.
 
-Import repo ini di [Vercel](https://vercel.com) — framework terdeteksi otomatis sebagai Next.js, tanpa environment variable tambahan. Versi live saat ini: **[by.stylish.my.id](https://by.stylish.my.id)**.
+## Quick Start
 
-## 📸 Kredit Foto
+Prasyarat: **Node.js ≥ 20.9** dan npm. Tidak ada environment
+variable yang dibutuhkan.
 
-Foto di `public/photos/` tetap milik fotografer/pemiliknya masing-masing, kredit juga tampil di halaman:
+```bash
+git clone https://github.com/Tvallyth/dehangout.git
+cd dehangout
+npm install
+npm run dev
+```
 
-- Kanal Amsterdam — **Cup of Jo**
-- Keukenhof — **Tusk Travel**
-- Giethoorn — **Wine Traveler**
-- Kinderdijk — kredit tampil di halaman
+Buka [http://localhost:3000](http://localhost:3000).
 
-## 📄 Lisensi
+## Scripts
 
-[MIT](LICENSE) — bebas dipakai, diubah, dan disebarluaskan. Foto tetap milik pemiliknya seperti di atas.
+| Perintah | Fungsi |
+| --- | --- |
+| `npm run dev` | Server pengembangan |
+| `npm run build` | Build produksi |
+| `npm run start` | Menjalankan hasil build |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | Pemeriksaan tipe TypeScript |
+
+## Deployment
+
+Import repo ini di [Vercel](https://vercel.com) — framework terdeteksi
+otomatis sebagai Next.js, tanpa environment variable tambahan.
+
+Versi live saat ini: **[by.stylish.my.id](https://by.stylish.my.id)**.
+
+## Performa & Aksesibilitas
+
+- **Mobile-first** — tata letak, jarak pin, dan skala tipografi
+  dirancang untuk layar HP terlebih dahulu.
+- **Animasi murah** — hanya `transform` / `opacity` / `clip-path`,
+  tanpa filter atau blend di jalur gerak.
+- **3D adaptif** — DPR dibatasi di mobile dan kualitas turun otomatis
+  saat frame melambat; bab 3D berhenti render di luar layar dan saat
+  tab tersembunyi.
+- **Lazy load** — Three.js baru dimuat saat bab 3D mendekati viewport,
+  dengan foto Kinderdijk sebagai fallback.
+- **Kontras dan keterbacaan** — teks tidak pernah tertimpa aktor
+  piring maupun label progres; area aman (*safe-area*) dihormati.
+
+## Palet Warna
+
+Perpaduan warna Belanda, dipakai disiplin: krem dan kobalt Delft
+dominan, oranye Koningsdag sebagai aksen, warna lain hanya garis dan
+titik kecil.
+
+| Warna | Hex | Asal |
+| --- | --- | --- |
+| Oranye Koningsdag | `#f36c21` | Hari Raja |
+| Kobalt Delft | `#21468b` | Keramik Delft / biru bendera |
+| Merah Bendera | `#ae1c28` | Bendera Belanda |
+| Hijau Polder | `#2e7d4f` | Tanah polder |
+| Kuning Tulip | `#f2c230` | Tulip dan keju |
+
+## Kredit Foto
+
+Foto di `public/photos/` tetap milik fotografer/pemiliknya
+masing-masing; kredit juga tampil di halaman.
+
+| Foto | Kredit |
+| --- | --- |
+| Kanal Amsterdam | Cup of Jo |
+| Keukenhof | Tusk Travel |
+| Giethoorn | Wine Traveler |
+| Kinderdijk | Kredit tampil di halaman |
+
+## Lisensi
+
+Kode berlisensi [MIT](LICENSE) — bebas dipakai, diubah, dan
+disebarluaskan. Foto tetap milik pemiliknya seperti di atas.
 
 ---
 
-<p align="center">
-  <strong>Tot ziens! 🇳🇱</strong><br/>
-  <a href="https://by.stylish.my.id">by.stylish.my.id</a>
-</p>
+<div align="center">
+
+**Tot ziens.**
+
+[by.stylish.my.id](https://by.stylish.my.id) · [github.com/Tvallyth/dehangout](https://github.com/Tvallyth/dehangout)
+
+</div>
