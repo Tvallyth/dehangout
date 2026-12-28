@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#21468b"/><stop offset=".55" stop-color="#f36c21"/><stop offset="1" stop-color="#f2c230"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ae1c28"/><stop offset=".33" stop-color="#f36c21"/><stop offset=".66" stop-color="#f2c230"/><stop offset="1" stop-color="#2e7d4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#sky)"/>
+  <circle cx="980" cy="92" r="58" fill="#fff3d6" opacity=".95"/>
+  <g stroke="#fff8ec" stroke-width="10" stroke-linecap="round" opacity=".95">
+    <line x1="250" y1="150" x2="150" y2="55"/><line x1="250" y1="150" x2="355" y2="55"/>
+    <line x1="250" y1="150" x2="150" y2="250"/><line x1="250" y1="150" x2="355" y2="250"/>
+  </g>
+  <path d="M205 330 L232 150 L272 150 L300 330 Z" fill="#17315f"/>
+  <circle cx="252" cy="150" r="16" fill="#fff8ec"/>
+  <rect y="318" width="1200" height="42" fill="url(#field)"/>
+  <text x="430" y="150" font-family="Georgia,serif" font-size="86" font-weight="700" fill="#fff8ec">De Windmolen</text>
+  <text x="435" y="205" font-family="Arial,sans-serif" font-size="30" letter-spacing="6" fill="#fff8ec">NEGERI KINCIR ANGIN</text>
+  <text x="435" y="255" font-family="Arial,sans-serif" font-size="24" fill="#fff8ec">Poster Delft · Film 3D Kinderdijk · Kanal · Tulip · Polder</text>
+  <rect x="435" y="278" width="150" height="10" fill="#ae1c28"/><rect x="585" y="278" width="150" height="10" fill="#ffffff"/><rect x="735" y="278" width="150" height="10" fill="#21468b"/>
+</svg>

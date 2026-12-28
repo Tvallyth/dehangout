@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0a2440"/>
+  <!-- sail lattice: empat bilah diagonal, spar krem + layar oranye -->
+  <g>
+    <g transform="rotate(45 32 25)">
+      <rect x="30.4" y="4" width="3.2" height="21" fill="#fbf6ea"/>
+      <rect x="33.6" y="4" width="7.5" height="15" fill="#f59a3c"/>
+    </g>
+    <g transform="rotate(135 32 25)">
+      <rect x="30.4" y="4" width="3.2" height="21" fill="#fbf6ea"/>
+      <rect x="33.6" y="4" width="7.5" height="15" fill="#f59a3c"/>
+    </g>
+    <g transform="rotate(225 32 25)">
+      <rect x="30.4" y="4" width="3.2" height="21" fill="#fbf6ea"/>
+      <rect x="33.6" y="4" width="7.5" height="15" fill="#f59a3c"/>
+    </g>
+    <g transform="rotate(315 32 25)">
+      <rect x="30.4" y="4" width="3.2" height="21" fill="#fbf6ea"/>
+      <rect x="33.6" y="4" width="7.5" height="15" fill="#f59a3c"/>
+    </g>
+  </g>
+  <!-- badan kincir -->
+  <path d="M25.5 58 L28.5 31 L35.5 31 L38.5 58 Z" fill="#fbf6ea"/>
+  <rect x="30" y="47" width="4" height="11" fill="#0a2440"/>
+  <circle cx="32" cy="25" r="3.6" fill="#d94f1e"/>
+</svg>
