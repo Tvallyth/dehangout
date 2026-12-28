@@ -17,7 +17,19 @@ dalam satu alur film. Tanpa unsur jual beli.
 [![Three.js](https://img.shields.io/badge/Three.js-3D-000000?style=flat-square&logo=three.js)](https://threejs.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
+[![GitHub stars](https://img.shields.io/github/stars/Tvallyth/dehangout?style=flat-square&color=f36c21)](https://github.com/Tvallyth/dehangout/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Tvallyth/dehangout?style=flat-square&color=21468b)](https://github.com/Tvallyth/dehangout/forks)
+[![Last commit](https://img.shields.io/github/last-commit/Tvallyth/dehangout?style=flat-square&color=2e7d4f)](https://github.com/Tvallyth/dehangout/commits/main)
+
 **[Buka live preview →](https://by.stylish.my.id)**
+
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tvallyth/dehangout)
+[![Website](https://img.shields.io/badge/Website-f36c21?style=for-the-badge&logo=googlechrome&logoColor=white)](https://by.stylish.my.id)
+
+<sub>Created by **De Vyc.jq**</sub>
 
 </div>
 
@@ -230,6 +242,18 @@ disebarluaskan. Foto tetap milik pemiliknya seperti di atas.
 
 **Tot ziens.**
 
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tvallyth/dehangout)
+[![Website](https://img.shields.io/badge/Website-f36c21?style=flat-square&logo=googlechrome&logoColor=white)](https://by.stylish.my.id)
+
 [by.stylish.my.id](https://by.stylish.my.id) · [github.com/Tvallyth/dehangout](https://github.com/Tvallyth/dehangout)
+
+Made with Next.js, Three.js, GSAP, and Lenis.
+
+**Copyright © 2026 De Vyc.jq. All rights reserved.**
+
+<sub>© 2026 De Vyc.jq — De Windmolen, negeri kincir angin.</sub>
 
 </div>
